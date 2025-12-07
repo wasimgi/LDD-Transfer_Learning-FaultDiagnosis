@@ -1,0 +1,17 @@
+# IDE / system files
+.vs/
+__pycache__/
+*.ipynb_checkpoints/
+
+# Large experiment artifacts and models
+Results/
+t-SNE Comparison/
+*.pth
+*.pt
+*.npz
+*.rar
+*.zip
+
+# Office docs (optional, they can be big)
+*.docx
+*.pptx
